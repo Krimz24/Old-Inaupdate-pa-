@@ -1,0 +1,123 @@
+/* === General Page Setup === */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* === Section Layout === */
+.home {
+    width: 100%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* === Image Side === */
+.image {
+    flex: 1;
+    min-width: 45%;
+}
+.image img {
+    width: 75%;
+    height: 75%;
+    object-fit: cover;
+}
+
+/* === Content Side === */
+.content {
+    flex: 1;
+    min-width: 45%;
+    padding: 40px;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+.content h1 span {
+    color: #ffd700;
+}
+
+.content p {
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+/* === Form === */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 80%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    outline: none;
+    color: #333;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* === Buttons === */
+.button {
+    background-color: #ffd700;
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #ffed4a;
+    transform: translateY(-2px);
+}
+
+/* === Links === */
+a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+    .image {
+        display: none;
+    }
+    .content {
+        padding: 30px;
+    }
+}
